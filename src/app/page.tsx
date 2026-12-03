@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Laptop } from "lucide-react";
 import { COUNSELLORS, EXAMS, FAQS, TEAM, TESTIMONIALS, getCollege, feeRange, formatLakh, packageStat } from "@/lib/data";
 import { Container, SectionHeading, TextLink } from "@/components/ui";
 import { HeroFinder } from "@/components/home/hero-finder";
@@ -14,7 +14,6 @@ import { Faq } from "@/components/faq";
 import { LeadButton } from "@/components/lead-button";
 import { LeadPopup } from "@/components/home/lead-popup";
 import { JsonLd } from "@/components/json-ld";
-import { OnlineBubble } from "@/components/online-bubble";
 
 export default function Home() {
   return (
@@ -89,8 +88,15 @@ function Hero() {
   return (
     <section className="relative h-[15rem] overflow-hidden bg-neutral-900 sm:h-[20rem] lg:h-auto">
       <HeroBanner />
-      <Link href="/online" aria-label="Online degrees" className="absolute top-[6.75rem] right-4 z-20 text-[0.9375rem] sm:top-[9rem] sm:right-6 lg:hidden">
-        <OnlineBubble />
+      <Link
+        href="/online"
+        className="online-blink online-bubble absolute top-[6.5rem] left-4 z-20 flex items-center gap-2 overflow-hidden rounded-full bg-logo-mint py-2.5 pr-4 pl-5 text-sm font-bold text-brand sm:top-[9rem] sm:left-6 lg:hidden"
+      >
+        <span aria-hidden className="absolute top-1.5 left-3.5 h-1.5 w-5 -rotate-12 rounded-full bg-white" />
+        <span aria-hidden className="online-shine absolute inset-y-0 left-0 w-4 bg-white/70" />
+        <Laptop className="relative size-4" aria-hidden />
+        <span className="relative">Online degrees</span>
+        <ArrowRight className="relative size-4" aria-hidden />
       </Link>
       <Container className="relative z-10 flex max-lg:min-h-0 max-lg:justify-start max-lg:pt-6 min-h-[calc(100svh-7rem)] [text-shadow:0_2px_18px_rgb(0_0_0/0.55)] flex-col justify-center pt-14 pb-10 lg:min-h-[calc(100svh-7.25rem)] lg:pt-[clamp(1rem,7svh,7rem)] lg:pb-[clamp(3.5rem,9svh,4rem)]">
         <h1 className="t-h1 animate-rise tracking-tight whitespace-nowrap text-white [animation-delay:100ms]">

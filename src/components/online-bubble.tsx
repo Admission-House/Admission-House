@@ -1,4 +1,4 @@
-/** The blinking mint glass drop that marks "Online" in the navbar and on the phone banner. */
+/** The blinking mint glass drop that marks "Online" in the navbar and in the phone menu. */
 export function OnlineBubble() {
   return (
     <span className="online-blink relative flex">
