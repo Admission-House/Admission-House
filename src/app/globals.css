@@ -336,3 +336,23 @@
 dialog {
   overscroll-behavior: contain;
 }
+
+/* "Online" in the navbar: a blinking mint glass drop with a passing shine. */
+.online-bubble {
+  box-shadow: inset 0 1.5px 1px #fff, inset 0 -3px 6px rgb(6 59 57 / 0.16), inset 0 0 0 1px rgb(6 59 57 / 0.12), 0 8px 18px -8px rgb(6 59 57 / 0.45);
+}
+.online-blink {
+  animation: online-blink 1.2s ease-in-out infinite;
+}
+@keyframes online-blink {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.94); }
+}
+.online-shine {
+  transform: translateX(-3rem);
+  animation: online-shine 3.2s ease-in-out infinite;
+}
+@keyframes online-shine {
+  0%, 60% { transform: translateX(-3rem) skewX(-20deg); }
+  90%, 100% { transform: translateX(9rem) skewX(-20deg); }
+}

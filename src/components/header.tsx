@@ -8,6 +8,7 @@ import { ArrowRight, ArrowUpRight, ChevronDown, Menu, Phone, Search, X } from "l
 import { CITIES, COLLEGES, COURSES, STREAMS } from "@/lib/data";
 import stats from "@/lib/directory-stats.json";
 import { Logo } from "./ui";
+import { OnlineBubble } from "./online-bubble";
 import { useLead } from "./providers";
 import { SITE, telHref } from "@/lib/site";
 
@@ -157,11 +158,11 @@ export function Header() {
                       aria-expanded={item.menu ? expanded : undefined}
                       onMouseEnter={() => openMega(item.menu)}
                       onFocus={() => openMega(item.menu)}
-                      className={`group relative flex h-full items-center gap-1 px-2 text-[0.9375rem] transition-colors xl:px-4 ${
+                      className={`group relative flex h-full items-center gap-1 px-1.5 text-[0.9375rem] transition-colors xl:px-4 ${
                         active ? "font-semibold text-brand" : "font-medium text-ink-80 hover:text-brand"
                       } ${expanded ? "text-brand" : ""}`}
                     >
-                      {item.label}
+                      {item.href === "/online" ? <OnlineBubble /> : item.label}
                       {item.menu && (
                         <ChevronDown className={`size-4 transition-transform duration-200 ${expanded ? "rotate-180" : ""}`} aria-hidden />
                       )}
@@ -245,7 +246,7 @@ export function Header() {
                         active ? "border-teal bg-mint-soft text-brand" : "border-transparent text-ink-80 active:bg-paper"
                       }`}
                     >
-                      {item.label}
+                      {item.href === "/online" ? <OnlineBubble /> : item.label}
                     </Link>
                   </li>
                 );

@@ -14,6 +14,7 @@ import { Faq } from "@/components/faq";
 import { LeadButton } from "@/components/lead-button";
 import { LeadPopup } from "@/components/home/lead-popup";
 import { JsonLd } from "@/components/json-ld";
+import { OnlineBubble } from "@/components/online-bubble";
 
 export default function Home() {
   return (
@@ -88,6 +89,9 @@ function Hero() {
   return (
     <section className="relative h-[15rem] overflow-hidden bg-neutral-900 sm:h-[20rem] lg:h-auto">
       <HeroBanner />
+      <Link href="/online" aria-label="Online degrees" className="absolute top-[6.75rem] right-4 z-20 text-[0.9375rem] sm:top-[9rem] sm:right-6 lg:hidden">
+        <OnlineBubble />
+      </Link>
       <Container className="relative z-10 flex max-lg:min-h-0 max-lg:justify-start max-lg:pt-6 min-h-[calc(100svh-7rem)] [text-shadow:0_2px_18px_rgb(0_0_0/0.55)] flex-col justify-center pt-14 pb-10 lg:min-h-[calc(100svh-7.25rem)] lg:pt-[clamp(1rem,7svh,7rem)] lg:pb-[clamp(3.5rem,9svh,4rem)]">
         <h1 className="t-h1 animate-rise tracking-tight whitespace-nowrap text-white [animation-delay:100ms]">
           Come With a Dream
