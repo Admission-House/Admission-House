@@ -797,7 +797,6 @@ export interface Counsellor {
 
 // Sample counsellors for the demo. Replace with the client's real team before launch; sections that show them hide themselves if this list is empty.
 export const COUNSELLORS: Counsellor[] = [
-  { name: "Riya Singh", initials: "RS", focus: [], languages: ["Hindi", "English"], years: 4, tone: "#0D7377", photo: "/images/c-riya-card.jpg", photoFull: "/images/c-riya.jpg" },
   { name: "Shankar", initials: "S", focus: [], languages: ["Hindi", "English"], years: 4, tone: "#EA7300", photo: "/images/c-shankar-card.jpg", photoFull: "/images/c-shankar.jpg" },
   { name: "Abhishek Sharma", initials: "AS", focus: [], languages: ["Hindi", "English"], years: 6, tone: "#E0475B", photo: "/images/c-abhishek-sharma-card.jpg", photoFull: "/images/c-abhishek-sharma.jpg" },
   { name: "Khushi Kushwah", initials: "KK", focus: [], languages: ["Hindi", "English"], years: 2, tone: "#C2410C", photo: "/images/c-khushi-card.jpg", photoFull: "/images/c-khushi.jpg" },
